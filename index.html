@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VOIN VPN — Политика конфиденциальности / Privacy Policy</title>
+  <meta name="description" content="Политика конфиденциальности приложения VOIN VPN. Privacy Policy of the VOIN VPN application." />
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #171a21;
+      --text: #e6e8ec;
+      --muted: #9aa0aa;
+      --accent: #4f8cff;
+      --border: #262b34;
+      --ok: #3fb950;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 32px 20px 80px; }
+    header { text-align: center; margin-bottom: 28px; }
+    .logo {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 64px; height: 64px; border-radius: 16px;
+      background: linear-gradient(135deg, #4f8cff, #2b5fd9);
+      font-weight: 800; font-size: 26px; color: #fff; letter-spacing: 1px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 26px; margin: 6px 0 2px; }
+    .sub { color: var(--muted); font-size: 14px; }
+    .lang-switch {
+      display: flex; gap: 8px; justify-content: center; margin: 20px 0 28px;
+    }
+    .lang-switch button {
+      background: var(--card); color: var(--text); border: 1px solid var(--border);
+      padding: 8px 18px; border-radius: 999px; cursor: pointer; font-size: 14px;
+      transition: all .15s ease;
+    }
+    .lang-switch button.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 22px 24px; margin-bottom: 18px;
+    }
+    h2 { font-size: 19px; margin: 4px 0 12px; }
+    h3 { font-size: 16px; margin: 18px 0 6px; color: var(--accent); }
+    p, li { color: var(--text); }
+    .muted { color: var(--muted); font-size: 14px; }
+    ul { padding-left: 22px; margin: 8px 0; }
+    li { margin: 6px 0; }
+    a { color: var(--accent); }
+    .badge {
+      display: inline-block; background: rgba(63,185,80,.12); color: var(--ok);
+      border: 1px solid rgba(63,185,80,.4); border-radius: 8px;
+      padding: 2px 10px; font-size: 13px; font-weight: 600; margin: 2px 6px 2px 0;
+    }
+    .highlight {
+      border-left: 3px solid var(--accent); background: rgba(79,140,255,.07);
+      padding: 12px 16px; border-radius: 0 8px 8px 0; margin: 14px 0;
+    }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14px; }
+    th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 28px; }
+    .hidden { display: none; }
+    code { background: #0b0d11; padding: 1px 6px; border-radius: 6px; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">VOIN</div>
+      <h1>VOIN VPN</h1>
+      <div class="sub" id="sub-effective">Дата вступления в силу: 24 июня 2026 г.</div>
+    </header>
+
+    <div class="lang-switch">
+      <button id="btn-ru" class="active" onclick="setLang('ru')">Русский</button>
+      <button id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+
+    <!-- ===================== РУССКАЯ ВЕРСИЯ ===================== -->
+    <div id="ru">
+      <div class="card">
+        <h2>Политика конфиденциальности</h2>
+        <p>Настоящая Политика конфиденциальности описывает, какие данные обрабатывает
+        мобильное приложение <strong>VOIN VPN</strong> (далее — «Приложение»), с какой
+        целью и как они защищаются. Используя Приложение, вы соглашаетесь с условиями
+        настоящей Политики.</p>
+        <div class="highlight">
+          <strong>Главное о VPN-трафике.</strong> Приложение <strong>НЕ ведёт журналы
+          вашей сетевой активности</strong>: мы не храним историю посещённых сайтов,
+          DNS-запросы, содержимое трафика, IP-адреса назначения или метаданные ваших
+          соединений. VPN служит исключительно для защищённой передачи вашего трафика.
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>1. Какие данные мы обрабатываем</h2>
+
+        <h3>1.1. Технический идентификатор устройства</h3>
+        <p>Приложение генерирует анонимный идентификатор устройства (случайный
+        <code>device_id</code>), не привязанный к вашей личности. Он нужен, чтобы
+        управлять VPN-сессией, подпиской и доступом к бесплатным функциям.</p>
+
+        <h3>1.2. Данные авторизации через Telegram</h3>
+        <p>Если вы входите через Telegram, мы получаем ваш числовой
+        <strong>Telegram ID</strong> и, при наличии, <strong>username</strong>. Эти
+        данные связываются с идентификатором устройства, чтобы определить статус вашей
+        подписки. Мы не получаем доступ к вашим переписке, контактам или номеру телефона.</p>
+
+        <h3>1.3. Статус подписки</h3>
+        <p>Мы храним факт наличия и срок действия подписки, привязанные к Telegram ID.</p>
+
+        <h3>1.4. Рекламные данные</h3>
+        <p>Приложение показывает рекламу с вознаграждением через <strong>Рекламную сеть
+        Яндекса (Яндекс РСЯ)</strong>. Рекламный SDK может собирать рекламные
+        идентификаторы и технические данные устройства в соответствии с
+        <a href="https://yandex.ru/legal/confidential/" target="_blank" rel="noopener">политикой конфиденциальности Яндекса</a>.</p>
+
+        <div class="highlight">
+          <strong>Чего мы НЕ собираем:</strong> имя, фамилию, email, номер телефона,
+          точную геолокацию, контакты, фотографии, историю браузера и содержимое
+          VPN-трафика.
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>2. Зачем мы используем данные</h2>
+        <table>
+          <tr><th>Данные</th><th>Цель</th></tr>
+          <tr><td>Идентификатор устройства</td><td>Управление VPN-сессией и доступом</td></tr>
+          <tr><td>Telegram ID / username</td><td>Авторизация и проверка подписки</td></tr>
+          <tr><td>Статус подписки</td><td>Предоставление платных функций</td></tr>
+          <tr><td>Рекламные идентификаторы</td><td>Показ рекламы с вознаграждением</td></tr>
+        </table>
+        <p class="muted">Мы обрабатываем минимально необходимый объём данных и только
+        для перечисленных целей.</p>
+      </div>
+
+      <div class="card">
+        <h2>3. Передача данных третьим лицам</h2>
+        <p>Мы <strong>не продаём</strong> и <strong>не передаём</strong> ваши данные
+        третьим лицам в рекламных целях. Данные могут обрабатываться следующими
+        поставщиками услуг исключительно для работы Приложения:</p>
+        <ul>
+          <li><strong>Telegram</strong> — авторизация (см. <a href="https://telegram.org/privacy" target="_blank" rel="noopener">политику Telegram</a>);</li>
+          <li><strong>Рекламная сеть Яндекса</strong> — показ рекламы;</li>
+          <li><strong>Наша серверная инфраструктура</strong> — обработка VPN-сессий и подписок.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>4. Хранение и безопасность</h2>
+        <ul>
+          <li>Данные хранятся на защищённых серверах и передаются по зашифрованным каналам (TLS/HTTPS).</li>
+          <li>VPN-туннель использует протокол AmneziaWG (на базе WireGuard) с современным шифрованием.</li>
+          <li>Технические данные сессий хранятся не дольше, чем требуется для работы сервиса.</li>
+          <li>Журналы сетевой активности пользователя не ведутся.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>5. Ваши права</h2>
+        <p>Вы вправе запросить удаление связанных с вами данных (Telegram ID и статус
+        подписки). Поскольку идентификатор устройства анонимен, его удаление
+        выполняется переустановкой Приложения. Для запроса на удаление данных
+        напишите нам на email, указанный ниже.</p>
+      </div>
+
+      <div class="card">
+        <h2>6. Дети</h2>
+        <p>Приложение не предназначено для лиц младше 18 лет и не собирает осознанно
+        данные несовершеннолетних.</p>
+      </div>
+
+      <div class="card">
+        <h2>7. Изменения</h2>
+        <p>Мы можем обновлять настоящую Политику. Новая редакция публикуется на этой
+        странице с обновлённой датой вступления в силу.</p>
+      </div>
+
+      <div class="card">
+        <h2>8. Контакты</h2>
+        <p>По вопросам конфиденциальности и для запросов на удаление данных:</p>
+        <p><strong>Email:</strong> <a href="mailto:sqwozebab@gmail.com">sqwozebab@gmail.com</a></p>
+      </div>
+    </div>
+
+    <!-- ===================== ENGLISH VERSION ===================== -->
+    <div id="en" class="hidden">
+      <div class="card">
+        <h2>Privacy Policy</h2>
+        <p>This Privacy Policy explains what data the <strong>VOIN VPN</strong> mobile
+        application (the "App") processes, for what purpose, and how it is protected.
+        By using the App, you agree to the terms of this Policy.</p>
+        <div class="highlight">
+          <strong>Key point about VPN traffic.</strong> The App <strong>does NOT keep
+          logs of your network activity</strong>: we do not store your browsing history,
+          DNS queries, traffic content, destination IP addresses, or connection metadata.
+          The VPN is used solely to transmit your traffic securely.
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>1. Data We Process</h2>
+
+        <h3>1.1. Technical Device Identifier</h3>
+        <p>The App generates an anonymous device identifier (a random
+        <code>device_id</code>) that is not linked to your identity. It is used to manage
+        the VPN session, subscription, and access to free features.</p>
+
+        <h3>1.2. Telegram Authorization Data</h3>
+        <p>If you sign in via Telegram, we receive your numeric <strong>Telegram ID</strong>
+        and, if available, your <strong>username</strong>. This data is linked to your
+        device identifier to determine your subscription status. We do not access your
+        messages, contacts, or phone number.</p>
+
+        <h3>1.3. Subscription Status</h3>
+        <p>We store the existence and expiration date of your subscription, linked to your Telegram ID.</p>
+
+        <h3>1.4. Advertising Data</h3>
+        <p>The App displays rewarded ads through the <strong>Yandex Advertising Network
+        (Yandex RSYa)</strong>. The advertising SDK may collect advertising identifiers
+        and technical device data in accordance with the
+        <a href="https://yandex.com/legal/confidential/" target="_blank" rel="noopener">Yandex Privacy Policy</a>.</p>
+
+        <div class="highlight">
+          <strong>What we do NOT collect:</strong> name, email, phone number, precise
+          location, contacts, photos, browsing history, or VPN traffic content.
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>2. How We Use Data</h2>
+        <table>
+          <tr><th>Data</th><th>Purpose</th></tr>
+          <tr><td>Device identifier</td><td>Managing the VPN session and access</td></tr>
+          <tr><td>Telegram ID / username</td><td>Authorization and subscription check</td></tr>
+          <tr><td>Subscription status</td><td>Providing paid features</td></tr>
+          <tr><td>Advertising identifiers</td><td>Displaying rewarded ads</td></tr>
+        </table>
+        <p class="muted">We process the minimum necessary amount of data and only for the purposes listed.</p>
+      </div>
+
+      <div class="card">
+        <h2>3. Sharing With Third Parties</h2>
+        <p>We do <strong>not sell</strong> and do <strong>not share</strong> your data
+        with third parties for advertising purposes. Data may be processed by the
+        following service providers solely to operate the App:</p>
+        <ul>
+          <li><strong>Telegram</strong> — authorization (see the <a href="https://telegram.org/privacy" target="_blank" rel="noopener">Telegram Privacy Policy</a>);</li>
+          <li><strong>Yandex Advertising Network</strong> — displaying ads;</li>
+          <li><strong>Our server infrastructure</strong> — processing VPN sessions and subscriptions.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>4. Storage and Security</h2>
+        <ul>
+          <li>Data is stored on secure servers and transmitted over encrypted channels (TLS/HTTPS).</li>
+          <li>The VPN tunnel uses the AmneziaWG protocol (based on WireGuard) with modern encryption.</li>
+          <li>Technical session data is retained no longer than necessary to operate the service.</li>
+          <li>No logs of user network activity are kept.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>5. Your Rights</h2>
+        <p>You may request deletion of data associated with you (Telegram ID and
+        subscription status). Since the device identifier is anonymous, it can be
+        cleared by reinstalling the App. To request data deletion, contact us at the
+        email below.</p>
+      </div>
+
+      <div class="card">
+        <h2>6. Children</h2>
+        <p>The App is not intended for individuals under 18 and does not knowingly
+        collect data from minors.</p>
+      </div>
+
+      <div class="card">
+        <h2>7. Changes</h2>
+        <p>We may update this Policy. The new version will be published on this page
+        with an updated effective date.</p>
+      </div>
+
+      <div class="card">
+        <h2>8. Contact</h2>
+        <p>For privacy questions and data deletion requests:</p>
+        <p><strong>Email:</strong> <a href="mailto:sqwozebab@gmail.com">sqwozebab@gmail.com</a></p>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2026 VOIN VPN. <span id="footer-note">Все права защищены.</span></p>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var ru = document.getElementById('ru');
+      var en = document.getElementById('en');
+      var btnRu = document.getElementById('btn-ru');
+      var btnEn = document.getElementById('btn-en');
+      var sub = document.getElementById('sub-effective');
+      var note = document.getElementById('footer-note');
+      if (lang === 'en') {
+        ru.classList.add('hidden'); en.classList.remove('hidden');
+        btnEn.classList.add('active'); btnRu.classList.remove('active');
+        document.documentElement.lang = 'en';
+        sub.textContent = 'Effective date: June 24, 2026';
+        note.textContent = 'All rights reserved.';
+      } else {
+        en.classList.add('hidden'); ru.classList.remove('hidden');
+        btnRu.classList.add('active'); btnEn.classList.remove('active');
+        document.documentElement.lang = 'ru';
+        sub.textContent = 'Дата вступления в силу: 24 июня 2026 г.';
+        note.textContent = 'Все права защищены.';
+      }
+    }
+    // Авто-выбор по языку браузера
+    if ((navigator.language || '').toLowerCase().indexOf('ru') === -1) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
